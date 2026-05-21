@@ -1,0 +1,15 @@
+body{
+  background: #f5f7fb;
+}
+
+table th{
+  white-space: nowrap;
+}
+
+.card{
+  background: white;
+}
+
+.btn{
+  font-weight: 600;
+}
